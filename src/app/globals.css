@@ -1,0 +1,94 @@
+@import "tailwindcss";
+@import "@fontsource/source-sans-3/400.css";
+@import "@fontsource/source-sans-3/600.css";
+@import "@fontsource/barlow-condensed/600.css";
+@import "@fontsource/barlow-condensed/700.css";
+
+:root {
+  --background: #090b10;
+  --foreground: #f4f1ea;
+  --card: #121722;
+  --card-foreground: #f4f1ea;
+  --primary: #ff7a18;
+  --primary-foreground: #1a0d04;
+  --secondary: #182033;
+  --secondary-foreground: #e7eefc;
+  --muted: #171c27;
+  --muted-foreground: #a7b0c2;
+  --accent: #2f6fed;
+  --accent-foreground: #f4f7ff;
+  --border: #2a3348;
+  --ring: #ff7a18;
+  --rarity-base: #b7bdc7;
+  --rarity-sport: #7ec8ff;
+  --rarity-special: #3d7eff;
+  --rarity-deluxe: #b06bff;
+  --rarity-import: #ff5a5a;
+  --rarity-exotic: #f5c451;
+  --rarity-black-market: #e23ca8;
+  --rarity-luxury: #ff8a2a;
+  --rarity-premium: #5ee0c5;
+  --rarity-legacy: #c9b59a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --font-sans: "Source Sans 3", sans-serif;
+  --font-display: "Barlow Condensed", sans-serif;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background:
+    radial-gradient(900px 420px at -10% -10%, rgb(255 122 24 / 18%), transparent 60%),
+    radial-gradient(800px 380px at 110% -20%, rgb(47 111 237 / 22%), transparent 55%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  min-height: 100%;
+}
+
+body::before {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  background-image: linear-gradient(
+    115deg,
+    transparent 0 46%,
+    rgb(255 255 255 / 3%) 46.2%,
+    transparent 46.5% 100%
+  );
+  mask-image: linear-gradient(to bottom, black, transparent 70%);
+}
+
+[data-rarity="base"] { --rarity: var(--rarity-base); }
+[data-rarity="sport"] { --rarity: var(--rarity-sport); }
+[data-rarity="special"] { --rarity: var(--rarity-special); }
+[data-rarity="deluxe"] { --rarity: var(--rarity-deluxe); }
+[data-rarity="import"] { --rarity: var(--rarity-import); }
+[data-rarity="exotic"] { --rarity: var(--rarity-exotic); }
+[data-rarity="black-market"] { --rarity: var(--rarity-black-market); }
+[data-rarity="luxury"] { --rarity: var(--rarity-luxury); }
+[data-rarity="premium"] { --rarity: var(--rarity-premium); }
+[data-rarity="legacy"] { --rarity: var(--rarity-legacy); }
+
+.font-display {
+  font-family: var(--font-display);
+}

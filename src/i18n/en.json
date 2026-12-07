@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "siteName": "Rocket League Library",
+    "description": "A fan library of Rocket League bodies, decals, wheels, boosts, trails, and goal explosions."
+  },
+  "nav": {
+    "home": "Home",
+    "items": "Items",
+    "language": "Language",
+    "main": "Main",
+    "skip": "Skip to content"
+  },
+  "footer": {
+    "disclaimer": "Fan-made library. Not affiliated with Psyonix or Epic Games. Item names are used so you can identify them. Descriptions and marks on this site are original."
+  },
+  "home": {
+    "kicker": "Item library",
+    "title": "Look up the garage without opening the game.",
+    "lede": "Bodies, decals, wheels, boosts, trails, and goal explosions, with the current rarity name and the one players still say out loud. Written for people who already play and for anyone learning what the items are.",
+    "searchLabel": "Search the library",
+    "searchPlaceholder": "Try Octane, Heatwave, or very rare",
+    "search": "Search",
+    "categories": "Categories"
+  },
+  "catalog": {
+    "all": "All items",
+    "result": "{count} item",
+    "results": "{count} items",
+    "empty": "Nothing in the library matches these filters.",
+    "clear": "Clear filters",
+    "filters": "Filters",
+    "closeFilters": "Close filters",
+    "searchLabel": "Search",
+    "searchPlaceholder": "Name, rarity, or description",
+    "category": "Category",
+    "anyCategory": "All categories",
+    "rarity": "Rarity",
+    "anyRarity": "Any rarity",
+    "paint": "Paint",
+    "anyPaint": "Painted or not",
+    "paintableOnly": "Paintable",
+    "notPaintable": "Not paintable",
+    "hitbox": "Hitbox",
+    "anyHitbox": "Any hitbox",
+    "sort": "Sort",
+    "sortName": "Name",
+    "sortRarity": "Rarest first",
+    "loading": "Opening the shelf…"
+  },
+  "item": {
+    "back": "Back to {category}",
+    "formerRarity": "Formerly {name}",
+    "paintable": "Paintable",
+    "notPaintable": "Not paintable",
+    "paints": "Paint finishes",
+    "hitbox": "Hitbox",
+    "length": "Length",
+    "width": "Width",
+    "height": "Height",
+    "units": "uu",
+    "fits": "Fits",
+    "fitsAll": "All bodies",
+    "related": "Related items"
+  },
+  "categories": {
+    "bodies": "Bodies",
+    "decals": "Decals",
+    "wheels": "Wheels",
+    "boosts": "Boosts",
+    "trails": "Trails",
+    "goal-explosions": "Goal explosions"
+  },
+  "categoryBlurbs": {
+    "bodies": "Cars and the six hitboxes they actually use.",
+    "decals": "Painted graphics, including the animated Black Market ones.",
+    "wheels": "From simple spokes to the exotic dishes players collect.",
+    "boosts": "The flame behind the car, stock and otherwise.",
+    "trails": "The ribbon that follows a car at speed.",
+    "goal-explosions": "What plays when the ball crosses the line."
+  },
+  "rarities": {
+    "base": "Base",
+    "sport": "Sport",
+    "special": "Special",
+    "deluxe": "Deluxe",
+    "import": "Import",
+    "exotic": "Exotic",
+    "black-market": "Black Market",
+    "luxury": "Luxury",
+    "premium": "Premium",
+    "legacy": "Legacy"
+  },
+  "raritiesFormer": {
+    "base": "Common",
+    "sport": "Uncommon",
+    "special": "Rare",
+    "deluxe": "Very Rare",
+    "luxury": "Limited"
+  },
+  "hitboxes": {
+    "octane": "Balanced and the most used. Taller than the long cars, which helps challenges and dribbles, with less reach in the air.",
+    "dominus": "Long and low. More reach for aerials, less height on the ground.",
+    "breakout": "The longest and one of the lowest. A narrower contact patch for precise hits.",
+    "hybrid": "Between Octane and Dominus: long, but taller than the flat cars.",
+    "plank": "The flattest preset. A wide, low contact patch.",
+    "merc": "The tallest and the narrowest. A high box with a tight shape."
+  },
+  "paints": {
+    "black": "Black",
+    "burnt-sienna": "Burnt Sienna",
+    "cobalt": "Cobalt",
+    "crimson": "Crimson",
+    "forest-green": "Forest Green",
+    "grey": "Grey",
+    "lime": "Lime",
+    "orange": "Orange",
+    "pink": "Pink",
+    "purple": "Purple",
+    "saffron": "Saffron",
+    "sky-blue": "Sky Blue",
+    "titanium-white": "Titanium White"
+  },
+  "languages": {
+    "en": "English",
+    "pt": "Português",
+    "es": "Español",
+    "fr": "Français"
+  },
+  "notFound": {
+    "title": "Not in the library",
+    "body": "That page is not part of the item shelf.",
+    "home": "Back to the library"
+  }
+}

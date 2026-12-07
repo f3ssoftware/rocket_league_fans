@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "siteName": "Biblioteca de Rocket League",
+    "description": "Una biblioteca de fans con carrocerías, calcomanías, ruedas, boosts, estelas y explosiones de gol de Rocket League."
+  },
+  "nav": {
+    "home": "Inicio",
+    "items": "Ítems",
+    "language": "Idioma",
+    "main": "Principal",
+    "skip": "Saltar al contenido"
+  },
+  "footer": {
+    "disclaimer": "Biblioteca hecha por fans. Sin vínculo con Psyonix ni Epic Games. Los nombres de los ítems sirven para identificarlos. Las descripciones y las marcas de este sitio son originales."
+  },
+  "home": {
+    "kicker": "Biblioteca de ítems",
+    "title": "Consulta el garaje sin abrir el juego.",
+    "lede": "Carrocerías, calcomanías, ruedas, boosts, estelas y explosiones de gol, con el nombre actual de la rareza y el que los jugadores todavía dicen. Escrito para quien ya juega y para quien está aprendiendo qué son los ítems.",
+    "searchLabel": "Buscar en la biblioteca",
+    "searchPlaceholder": "Prueba Octane, Heatwave o very rare",
+    "search": "Buscar",
+    "categories": "Categorías"
+  },
+  "catalog": {
+    "all": "Todos los ítems",
+    "result": "{count} ítem",
+    "results": "{count} ítems",
+    "empty": "Nada en la biblioteca coincide con estos filtros.",
+    "clear": "Limpiar filtros",
+    "filters": "Filtros",
+    "closeFilters": "Cerrar filtros",
+    "searchLabel": "Búsqueda",
+    "searchPlaceholder": "Nombre, rareza o descripción",
+    "category": "Categoría",
+    "anyCategory": "Todas las categorías",
+    "rarity": "Rareza",
+    "anyRarity": "Cualquier rareza",
+    "paint": "Pintura",
+    "anyPaint": "Pintable o no",
+    "paintableOnly": "Pintable",
+    "notPaintable": "No pintable",
+    "hitbox": "Hitbox",
+    "anyHitbox": "Cualquier hitbox",
+    "sort": "Ordenar",
+    "sortName": "Nombre",
+    "sortRarity": "Más raros primero",
+    "loading": "Abriendo el estante…"
+  },
+  "item": {
+    "back": "Volver a {category}",
+    "formerRarity": "Antes {name}",
+    "paintable": "Pintable",
+    "notPaintable": "No pintable",
+    "paints": "Acabados de pintura",
+    "hitbox": "Hitbox",
+    "length": "Largo",
+    "width": "Ancho",
+    "height": "Alto",
+    "units": "uu",
+    "fits": "Sirve en",
+    "fitsAll": "Todas las carrocerías",
+    "related": "Ítems relacionados"
+  },
+  "categories": {
+    "bodies": "Carrocerías",
+    "decals": "Calcomanías",
+    "wheels": "Ruedas",
+    "boosts": "Boosts",
+    "trails": "Estelas",
+    "goal-explosions": "Explosiones de gol"
+  },
+  "categoryBlurbs": {
+    "bodies": "Autos y los seis hitboxes que realmente usan.",
+    "decals": "Gráficos sobre la pintura, incluidas las animaciones Black Market.",
+    "wheels": "De radios simples a los platos que se coleccionan.",
+    "boosts": "La llama detrás del auto, de serie o no.",
+    "trails": "La cinta que sigue al auto a velocidad.",
+    "goal-explosions": "Lo que suena cuando la pelota cruza la línea."
+  },
+  "rarities": {
+    "base": "Base",
+    "sport": "Sport",
+    "special": "Special",
+    "deluxe": "Deluxe",
+    "import": "Import",
+    "exotic": "Exotic",
+    "black-market": "Black Market",
+    "luxury": "Luxury",
+    "premium": "Premium",
+    "legacy": "Legacy"
+  },
+  "raritiesFormer": {
+    "base": "Común",
+    "sport": "Poco común",
+    "special": "Raro",
+    "deluxe": "Muy raro",
+    "luxury": "Limitado"
+  },
+  "hitboxes": {
+    "octane": "Equilibrado y el más usado. Más alto que los autos largos, lo que ayuda en los desafíos y los dribles, con menos alcance en el aire.",
+    "dominus": "Largo y bajo. Más alcance en los aéreos, menos altura en el suelo.",
+    "breakout": "El más largo y uno de los más bajos. Una zona de contacto más angosta para toques precisos.",
+    "hybrid": "Entre el Octane y el Dominus: largo, pero más alto que los autos planos.",
+    "plank": "El preset más plano. Una zona de contacto ancha y baja.",
+    "merc": "El más alto y el más angosto. Una caja alta con una forma cerrada."
+  },
+  "paints": {
+    "black": "Negro",
+    "burnt-sienna": "Burnt Sienna",
+    "cobalt": "Cobalto",
+    "crimson": "Carmesí",
+    "forest-green": "Verde bosque",
+    "grey": "Gris",
+    "lime": "Lima",
+    "orange": "Naranja",
+    "pink": "Rosa",
+    "purple": "Púrpura",
+    "saffron": "Azafrán",
+    "sky-blue": "Azul cielo",
+    "titanium-white": "Blanco titanio"
+  },
+  "languages": {
+    "en": "English",
+    "pt": "Português",
+    "es": "Español",
+    "fr": "Français"
+  },
+  "notFound": {
+    "title": "Fuera de la biblioteca",
+    "body": "Esa página no forma parte del estante de ítems.",
+    "home": "Volver a la biblioteca"
+  }
+}
