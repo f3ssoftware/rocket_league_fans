@@ -1,0 +1,186 @@
+{
+  "meta": {
+    "siteName": "Biblioteca de Rocket League",
+    "description": "Uma biblioteca de fãs com itens de Rocket League e treinos privados personalizados.",
+    "tagline": "Biblioteca de fãs"
+  },
+  "nav": {
+    "home": "Início",
+    "items": "Itens",
+    "training": "Treinos",
+    "language": "Idioma",
+    "main": "Principal",
+    "skip": "Pular para o conteúdo"
+  },
+  "footer": {
+    "disclaimer": "Biblioteca feita por fãs. Sem ligação com a Psyonix ou a Epic Games. Os nomes dos itens e os códigos de treino servem para identificá-los. As descrições e as marcas deste site são originais. Os pacotes pertencem a quem os criou."
+  },
+  "home": {
+    "kicker": "Biblioteca de itens",
+    "title": "Consulte a garagem sem abrir o jogo.",
+    "lede": "Carrocerias, decalques, rodas, boosts, rastros e explosões de gol, com o nome atual da raridade e o que os jogadores ainda falam. Escrito para quem já joga e para quem está aprendendo o que os itens são.",
+    "searchLabel": "Buscar na biblioteca",
+    "searchPlaceholder": "Tente Octane, Heatwave ou very rare",
+    "search": "Buscar",
+    "categories": "Categorias",
+    "trainingTitle": "Treinos privados",
+    "trainingLede": "Pacotes personalizados que você carrega pelo código e faz sozinho. Busque por habilidade, criador ou o próprio código.",
+    "trainingSearchLabel": "Encontrar um treino",
+    "trainingSearchPlaceholder": "Tente aéreos, Poquito ou 42BF",
+    "trainingOpen": "Ver todos os pacotes"
+  },
+  "catalog": {
+    "all": "Todos os itens",
+    "result": "{count} item",
+    "results": "{count} itens",
+    "empty": "Nada na biblioteca combina com estes filtros.",
+    "clear": "Limpar filtros",
+    "filters": "Filtros",
+    "closeFilters": "Fechar filtros",
+    "searchLabel": "Busca",
+    "searchPlaceholder": "Nome, raridade ou descrição",
+    "category": "Categoria",
+    "anyCategory": "Todas as categorias",
+    "rarity": "Raridade",
+    "anyRarity": "Qualquer raridade",
+    "paint": "Pintura",
+    "anyPaint": "Pintável ou não",
+    "paintableOnly": "Pintável",
+    "notPaintable": "Não pintável",
+    "hitbox": "Hitbox",
+    "anyHitbox": "Qualquer hitbox",
+    "sort": "Ordenar",
+    "sortName": "Nome",
+    "sortRarity": "Mais raros primeiro",
+    "loading": "Abrindo a estante…"
+  },
+  "item": {
+    "back": "Voltar para {category}",
+    "formerRarity": "Antes {name}",
+    "paintable": "Pintável",
+    "notPaintable": "Não pintável",
+    "paints": "Acabamentos de tinta",
+    "hitbox": "Hitbox",
+    "length": "Comprimento",
+    "width": "Largura",
+    "height": "Altura",
+    "units": "uu",
+    "fits": "Serve em",
+    "fitsAll": "Todas as carrocerias",
+    "related": "Itens relacionados"
+  },
+  "categories": {
+    "bodies": "Carrocerias",
+    "decals": "Decalques",
+    "wheels": "Rodas",
+    "boosts": "Boosts",
+    "trails": "Rastros",
+    "goal-explosions": "Explosões de gol"
+  },
+  "categoryBlurbs": {
+    "bodies": "Carros e os seis hitboxes que eles realmente usam.",
+    "decals": "Gráficos na pintura, inclusive os Black Market animados.",
+    "wheels": "De raios simples aos pratos que os jogadores colecionam.",
+    "boosts": "A chama atrás do carro, original ou não.",
+    "trails": "A fita que segue o carro em velocidade.",
+    "goal-explosions": "O que toca quando a bola cruza a linha."
+  },
+  "rarities": {
+    "base": "Base",
+    "sport": "Sport",
+    "special": "Special",
+    "deluxe": "Deluxe",
+    "import": "Import",
+    "exotic": "Exotic",
+    "black-market": "Black Market",
+    "luxury": "Luxury",
+    "premium": "Premium",
+    "legacy": "Legacy"
+  },
+  "raritiesFormer": {
+    "base": "Comum",
+    "sport": "Incomum",
+    "special": "Raro",
+    "deluxe": "Muito raro",
+    "luxury": "Limitado"
+  },
+  "hitboxes": {
+    "octane": "Equilibrado e o mais usado. Mais alto que os carros longos, o que ajuda nos desafios e nos dribles, com menos alcance no ar.",
+    "dominus": "Longo e baixo. Mais alcance nos aéreos, menos altura no chão.",
+    "breakout": "O mais longo e um dos mais baixos. Uma área de contato mais estreita para toques precisos.",
+    "hybrid": "Entre o Octane e o Dominus: longo, mas mais alto que os carros baixos.",
+    "plank": "O preset mais chato. Uma área de contato larga e baixa.",
+    "merc": "O mais alto e o mais estreito. Uma caixa alta com um formato apertado."
+  },
+  "paints": {
+    "black": "Preto",
+    "burnt-sienna": "Burnt Sienna",
+    "cobalt": "Cobalto",
+    "crimson": "Carmesim",
+    "forest-green": "Verde-floresta",
+    "grey": "Cinza",
+    "lime": "Lima",
+    "orange": "Laranja",
+    "pink": "Rosa",
+    "purple": "Roxo",
+    "saffron": "Açafrão",
+    "sky-blue": "Azul-celeste",
+    "titanium-white": "Branco titânio"
+  },
+  "languages": {
+    "en": "English",
+    "pt": "Português",
+    "es": "Español",
+    "fr": "Français"
+  },
+  "training": {
+    "all": "Treinos privados",
+    "result": "{count} pacote",
+    "results": "{count} pacotes",
+    "empty": "Nenhum pacote combina com esses filtros.",
+    "clear": "Limpar filtros",
+    "filters": "Filtros",
+    "closeFilters": "Fechar filtros",
+    "searchLabel": "Buscar treinos",
+    "searchPlaceholder": "Habilidade, criador, nome ou código",
+    "skill": "Habilidade",
+    "anySkill": "Qualquer habilidade",
+    "difficulty": "Nível",
+    "anyDifficulty": "Qualquer nível",
+    "sort": "Ordenar",
+    "sortName": "Nome",
+    "sortDifficulty": "Mais difíceis primeiro",
+    "loading": "Abrindo os pacotes…",
+    "code": "Código do treino",
+    "copy": "Copiar código",
+    "copied": "Copiado",
+    "creator": "Criador",
+    "shots": "Bolas",
+    "howTitle": "Como carregar",
+    "howBody": "No jogo, abra Jogar, depois Treinamento, depois Treinamento personalizado, e digite este código. O pacote roda numa sessão privada. Favorite lá se quiser ele na lista da próxima vez.",
+    "codeNote": "Se o jogo recusar o código, quem criou o pacote pode tê-lo removido.",
+    "back": "Voltar aos treinos",
+    "related": "Mais desta habilidade",
+    "privateNote": "Pacotes da comunidade que você carrega pelo código e faz sozinho. Não são os tutoriais prontos da Psyonix.",
+    "skills": {
+      "shooting": "Chute",
+      "aerials": "Aéreos",
+      "dribbling": "Drible",
+      "saves": "Defesas",
+      "wall": "Parede",
+      "redirects": "Desvios",
+      "kickoffs": "Saídas",
+      "mixed": "Misto"
+    },
+    "difficulties": {
+      "beginner": "Iniciante",
+      "intermediate": "Intermediário",
+      "advanced": "Avançado"
+    }
+  },
+  "notFound": {
+    "title": "Fora da biblioteca",
+    "body": "Essa página não faz parte da estante de itens.",
+    "home": "Voltar à biblioteca"
+  }
+}

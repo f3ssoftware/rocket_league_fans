@@ -1,0 +1,186 @@
+{
+  "meta": {
+    "siteName": "Bibliothèque Rocket League",
+    "description": "Une bibliothèque de fans pour les objets Rocket League et les entraînements privés personnalisés.",
+    "tagline": "Bibliothèque de fans"
+  },
+  "nav": {
+    "home": "Accueil",
+    "items": "Objets",
+    "training": "Entraînement",
+    "language": "Langue",
+    "main": "Principal",
+    "skip": "Aller au contenu"
+  },
+  "footer": {
+    "disclaimer": "Bibliothèque faite par des fans. Sans lien avec Psyonix ni Epic Games. Les noms d'objets et les codes d'entraînement servent à les identifier. Les descriptions et les marques de ce site sont originales. Les packs appartiennent à leurs créateurs."
+  },
+  "home": {
+    "kicker": "Bibliothèque d'objets",
+    "title": "Consultez le garage sans lancer le jeu.",
+    "lede": "Carrosseries, décalques, roues, boosts, traînées et explosions de but, avec le nom actuel de la rareté et celui que les joueurs disent encore. Écrit pour ceux qui jouent déjà et pour ceux qui apprennent ce que sont les objets.",
+    "searchLabel": "Chercher dans la bibliothèque",
+    "searchPlaceholder": "Essayez Octane, Heatwave ou very rare",
+    "search": "Chercher",
+    "categories": "Catégories",
+    "trainingTitle": "Entraînements privés",
+    "trainingLede": "Des packs personnalisés que vous chargez avec le code et faites seul. Cherchez par geste, créateur ou le code lui-même.",
+    "trainingSearchLabel": "Trouver un entraînement",
+    "trainingSearchPlaceholder": "Essayez aériens, Poquito ou 42BF",
+    "trainingOpen": "Voir tous les packs"
+  },
+  "catalog": {
+    "all": "Tous les objets",
+    "result": "{count} objet",
+    "results": "{count} objets",
+    "empty": "Rien dans la bibliothèque ne correspond à ces filtres.",
+    "clear": "Effacer les filtres",
+    "filters": "Filtres",
+    "closeFilters": "Fermer les filtres",
+    "searchLabel": "Recherche",
+    "searchPlaceholder": "Nom, rareté ou description",
+    "category": "Catégorie",
+    "anyCategory": "Toutes les catégories",
+    "rarity": "Rareté",
+    "anyRarity": "Toutes les raretés",
+    "paint": "Peinture",
+    "anyPaint": "Peignable ou non",
+    "paintableOnly": "Peignable",
+    "notPaintable": "Non peignable",
+    "hitbox": "Hitbox",
+    "anyHitbox": "Tous les hitbox",
+    "sort": "Trier",
+    "sortName": "Nom",
+    "sortRarity": "Plus rares d'abord",
+    "loading": "Ouverture du rayon…"
+  },
+  "item": {
+    "back": "Retour à {category}",
+    "formerRarity": "Autrefois {name}",
+    "paintable": "Peignable",
+    "notPaintable": "Non peignable",
+    "paints": "Teintes",
+    "hitbox": "Hitbox",
+    "length": "Longueur",
+    "width": "Largeur",
+    "height": "Hauteur",
+    "units": "uu",
+    "fits": "Convient à",
+    "fitsAll": "Toutes les carrosseries",
+    "related": "Objets liés"
+  },
+  "categories": {
+    "bodies": "Carrosseries",
+    "decals": "Décalques",
+    "wheels": "Roues",
+    "boosts": "Boosts",
+    "trails": "Traînées",
+    "goal-explosions": "Explosions de but"
+  },
+  "categoryBlurbs": {
+    "bodies": "Les voitures et les six hitbox qu'elles utilisent vraiment.",
+    "decals": "Les graphismes de peinture, y compris les animations Black Market.",
+    "wheels": "Des bâtons simples aux jantes que l'on collectionne.",
+    "boosts": "La flamme derrière la voiture, d'origine ou non.",
+    "trails": "Le ruban qui suit la voiture à vitesse.",
+    "goal-explosions": "Ce qui se joue quand le ballon franchit la ligne."
+  },
+  "rarities": {
+    "base": "Base",
+    "sport": "Sport",
+    "special": "Special",
+    "deluxe": "Deluxe",
+    "import": "Import",
+    "exotic": "Exotic",
+    "black-market": "Black Market",
+    "luxury": "Luxury",
+    "premium": "Premium",
+    "legacy": "Legacy"
+  },
+  "raritiesFormer": {
+    "base": "Commun",
+    "sport": "Peu commun",
+    "special": "Rare",
+    "deluxe": "Très rare",
+    "luxury": "Limité"
+  },
+  "hitboxes": {
+    "octane": "Équilibré et le plus utilisé. Plus haut que les voitures longues, ce qui aide les duels et les dribbles, avec moins d'allonge en l'air.",
+    "dominus": "Long et bas. Plus d'allonge en aérien, moins de hauteur au sol.",
+    "breakout": "Le plus long et l'un des plus bas. Une zone de contact plus étroite pour des touches précises.",
+    "hybrid": "Entre l'Octane et la Dominus : long, mais plus haut que les voitures plates.",
+    "plank": "Le preset le plus plat. Une zone de contact large et basse.",
+    "merc": "Le plus haut et le plus étroit. Une boîte haute à la forme ramassée."
+  },
+  "paints": {
+    "black": "Noir",
+    "burnt-sienna": "Burnt Sienna",
+    "cobalt": "Cobalt",
+    "crimson": "Cramoisi",
+    "forest-green": "Vert forêt",
+    "grey": "Gris",
+    "lime": "Lime",
+    "orange": "Orange",
+    "pink": "Rose",
+    "purple": "Violet",
+    "saffron": "Safran",
+    "sky-blue": "Bleu ciel",
+    "titanium-white": "Blanc titane"
+  },
+  "languages": {
+    "en": "English",
+    "pt": "Português",
+    "es": "Español",
+    "fr": "Français"
+  },
+  "training": {
+    "all": "Entraînements privés",
+    "result": "{count} pack",
+    "results": "{count} packs",
+    "empty": "Aucun pack ne correspond à ces filtres.",
+    "clear": "Effacer les filtres",
+    "filters": "Filtres",
+    "closeFilters": "Fermer les filtres",
+    "searchLabel": "Chercher un entraînement",
+    "searchPlaceholder": "Geste, créateur, nom ou code",
+    "skill": "Geste",
+    "anySkill": "Tous les gestes",
+    "difficulty": "Niveau",
+    "anyDifficulty": "Tous les niveaux",
+    "sort": "Trier",
+    "sortName": "Nom",
+    "sortDifficulty": "Les plus durs d'abord",
+    "loading": "Ouverture des packs…",
+    "code": "Code d'entraînement",
+    "copy": "Copier le code",
+    "copied": "Copié",
+    "creator": "Créateur",
+    "shots": "Tirs",
+    "howTitle": "Comment le lancer",
+    "howBody": "Dans le jeu, ouvrez Jouer, puis Entraînement, puis Entraînement personnalisé, et entrez ce code. Le pack se lance dans une séance privée. Mettez-le en favori là-bas si vous voulez le retrouver.",
+    "codeNote": "Si le jeu refuse le code, son créateur a peut-être retiré le pack.",
+    "back": "Retour aux entraînements",
+    "related": "D'autres pour ce geste",
+    "privateNote": "Packs de la communauté que vous chargez avec le code et faites seul. Ce ne sont pas les tutoriels intégrés de Psyonix.",
+    "skills": {
+      "shooting": "Tir",
+      "aerials": "Aériens",
+      "dribbling": "Dribble",
+      "saves": "Arrêts",
+      "wall": "Mur",
+      "redirects": "Redirections",
+      "kickoffs": "Engagements",
+      "mixed": "Mixte"
+    },
+    "difficulties": {
+      "beginner": "Débutant",
+      "intermediate": "Intermédiaire",
+      "advanced": "Avancé"
+    }
+  },
+  "notFound": {
+    "title": "Absent de la bibliothèque",
+    "body": "Cette page ne fait pas partie du rayon d'objets.",
+    "home": "Retour à la bibliothèque"
+  }
+}
