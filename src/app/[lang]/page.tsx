@@ -75,6 +75,38 @@ export default async function HomePage({
           ))}
         </ul>
       </section>
+
+      <section className="grid gap-4 rounded-xl border border-border bg-card p-5">
+        <p className="font-display text-sm tracking-[0.22em] text-accent uppercase">
+          {dict.nav.training}
+        </p>
+        <h2 className="font-display text-4xl tracking-wide uppercase">
+          {dict.home.trainingTitle}
+        </h2>
+        <p className="max-w-2xl text-muted-foreground">{dict.home.trainingLede}</p>
+        <Form action="/training" className="grid max-w-xl gap-2">
+          <input type="hidden" name="lang" value={lang} />
+          <label htmlFor="training-home-search" className="text-sm">
+            {dict.home.trainingSearchLabel}
+          </label>
+          <div className="flex flex-col gap-2 sm:flex-row">
+            <Input
+              id="training-home-search"
+              name="q"
+              placeholder={dict.home.trainingSearchPlaceholder}
+            />
+            <Button type="submit" variant="secondary">
+              {dict.home.search}
+            </Button>
+          </div>
+        </Form>
+        <Link
+          href={hrefWithLang("/training", lang)}
+          className="text-sm text-primary hover:underline"
+        >
+          {dict.home.trainingOpen}
+        </Link>
+      </section>
     </div>
   );
 }

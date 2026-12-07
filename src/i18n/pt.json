@@ -1,17 +1,19 @@
 {
   "meta": {
     "siteName": "Biblioteca de Rocket League",
-    "description": "Uma biblioteca de fãs com carrocerias, decalques, rodas, boosts, rastros e explosões de gol de Rocket League."
+    "description": "Uma biblioteca de fãs com itens de Rocket League e treinos privados personalizados.",
+    "tagline": "Biblioteca de fãs"
   },
   "nav": {
     "home": "Início",
     "items": "Itens",
+    "training": "Treinos",
     "language": "Idioma",
     "main": "Principal",
     "skip": "Pular para o conteúdo"
   },
   "footer": {
-    "disclaimer": "Biblioteca feita por fãs. Sem ligação com a Psyonix ou a Epic Games. Os nomes dos itens servem para identificá-los. As descrições e as marcas deste site são originais."
+    "disclaimer": "Biblioteca feita por fãs. Sem ligação com a Psyonix ou a Epic Games. Os nomes dos itens e os códigos de treino servem para identificá-los. As descrições e as marcas deste site são originais. Os pacotes pertencem a quem os criou."
   },
   "home": {
     "kicker": "Biblioteca de itens",
@@ -20,7 +22,12 @@
     "searchLabel": "Buscar na biblioteca",
     "searchPlaceholder": "Tente Octane, Heatwave ou very rare",
     "search": "Buscar",
-    "categories": "Categorias"
+    "categories": "Categorias",
+    "trainingTitle": "Treinos privados",
+    "trainingLede": "Pacotes personalizados que você carrega pelo código e faz sozinho. Busque por habilidade, criador ou o próprio código.",
+    "trainingSearchLabel": "Encontrar um treino",
+    "trainingSearchPlaceholder": "Tente aéreos, Poquito ou 42BF",
+    "trainingOpen": "Ver todos os pacotes"
   },
   "catalog": {
     "all": "Todos os itens",
@@ -125,6 +132,51 @@
     "pt": "Português",
     "es": "Español",
     "fr": "Français"
+  },
+  "training": {
+    "all": "Treinos privados",
+    "result": "{count} pacote",
+    "results": "{count} pacotes",
+    "empty": "Nenhum pacote combina com esses filtros.",
+    "clear": "Limpar filtros",
+    "filters": "Filtros",
+    "closeFilters": "Fechar filtros",
+    "searchLabel": "Buscar treinos",
+    "searchPlaceholder": "Habilidade, criador, nome ou código",
+    "skill": "Habilidade",
+    "anySkill": "Qualquer habilidade",
+    "difficulty": "Nível",
+    "anyDifficulty": "Qualquer nível",
+    "sort": "Ordenar",
+    "sortName": "Nome",
+    "sortDifficulty": "Mais difíceis primeiro",
+    "loading": "Abrindo os pacotes…",
+    "code": "Código do treino",
+    "copy": "Copiar código",
+    "copied": "Copiado",
+    "creator": "Criador",
+    "shots": "Bolas",
+    "howTitle": "Como carregar",
+    "howBody": "No jogo, abra Jogar, depois Treinamento, depois Treinamento personalizado, e digite este código. O pacote roda numa sessão privada. Favorite lá se quiser ele na lista da próxima vez.",
+    "codeNote": "Se o jogo recusar o código, quem criou o pacote pode tê-lo removido.",
+    "back": "Voltar aos treinos",
+    "related": "Mais desta habilidade",
+    "privateNote": "Pacotes da comunidade que você carrega pelo código e faz sozinho. Não são os tutoriais prontos da Psyonix.",
+    "skills": {
+      "shooting": "Chute",
+      "aerials": "Aéreos",
+      "dribbling": "Drible",
+      "saves": "Defesas",
+      "wall": "Parede",
+      "redirects": "Desvios",
+      "kickoffs": "Saídas",
+      "mixed": "Misto"
+    },
+    "difficulties": {
+      "beginner": "Iniciante",
+      "intermediate": "Intermediário",
+      "advanced": "Avançado"
+    }
   },
   "notFound": {
     "title": "Fora da biblioteca",

@@ -31,7 +31,7 @@ export function Shell({
               {dict.meta.siteName}
             </span>
             <span className="text-xs tracking-[0.18em] text-muted-foreground uppercase">
-              {dict.home.kicker}
+              {dict.meta.tagline}
             </span>
           </Link>
           <nav aria-label={dict.nav.main} className="flex items-center gap-2">
@@ -46,6 +46,12 @@ export function Shell({
               className="rounded-md px-3 py-2 text-sm hover:bg-white/5"
             >
               {dict.nav.items}
+            </Link>
+            <Link
+              href={hrefWithLang("/training", lang)}
+              className="rounded-md px-3 py-2 text-sm hover:bg-white/5"
+            >
+              {dict.nav.training}
             </Link>
             <Suspense
               fallback={

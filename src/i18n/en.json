@@ -1,17 +1,19 @@
 {
   "meta": {
     "siteName": "Rocket League Library",
-    "description": "A fan library of Rocket League bodies, decals, wheels, boosts, trails, and goal explosions."
+    "description": "A fan library of Rocket League items and private custom training packs.",
+    "tagline": "Fan library"
   },
   "nav": {
     "home": "Home",
     "items": "Items",
+    "training": "Training",
     "language": "Language",
     "main": "Main",
     "skip": "Skip to content"
   },
   "footer": {
-    "disclaimer": "Fan-made library. Not affiliated with Psyonix or Epic Games. Item names are used so you can identify them. Descriptions and marks on this site are original."
+    "disclaimer": "Fan-made library. Not affiliated with Psyonix or Epic Games. Item names and training codes are used so you can identify them. Descriptions and marks on this site are original. The packs belong to the players who made them."
   },
   "home": {
     "kicker": "Item library",
@@ -20,7 +22,12 @@
     "searchLabel": "Search the library",
     "searchPlaceholder": "Try Octane, Heatwave, or very rare",
     "search": "Search",
-    "categories": "Categories"
+    "categories": "Categories",
+    "trainingTitle": "Private training",
+    "trainingLede": "Custom packs you load by code and run on your own. Search by skill, creator, or the code itself.",
+    "trainingSearchLabel": "Find a training pack",
+    "trainingSearchPlaceholder": "Try aerials, Poquito, or 42BF",
+    "trainingOpen": "Browse every pack"
   },
   "catalog": {
     "all": "All items",
@@ -125,6 +132,51 @@
     "pt": "Português",
     "es": "Español",
     "fr": "Français"
+  },
+  "training": {
+    "all": "Private training",
+    "result": "{count} pack",
+    "results": "{count} packs",
+    "empty": "No pack matches these filters.",
+    "clear": "Clear filters",
+    "filters": "Filters",
+    "closeFilters": "Close filters",
+    "searchLabel": "Search training packs",
+    "searchPlaceholder": "Skill, creator, name, or code",
+    "skill": "Skill",
+    "anySkill": "Any skill",
+    "difficulty": "Level",
+    "anyDifficulty": "Any level",
+    "sort": "Sort",
+    "sortName": "Name",
+    "sortDifficulty": "Hardest first",
+    "loading": "Opening the packs…",
+    "code": "Training code",
+    "copy": "Copy code",
+    "copied": "Copied",
+    "creator": "Creator",
+    "shots": "Shots",
+    "howTitle": "How to load it",
+    "howBody": "In the game, open Play, then Training, then Custom Training, and enter this code. The pack runs as a private session. Favorite it there if you want it on the list next time.",
+    "codeNote": "If the game rejects the code, the creator may have removed the pack.",
+    "back": "Back to training",
+    "related": "More for this skill",
+    "privateNote": "Community packs you load by code and run alone. These are not the built-in Psyonix tutorials.",
+    "skills": {
+      "shooting": "Shooting",
+      "aerials": "Aerials",
+      "dribbling": "Dribbling",
+      "saves": "Saves",
+      "wall": "Wall play",
+      "redirects": "Redirects",
+      "kickoffs": "Kickoffs",
+      "mixed": "Mixed"
+    },
+    "difficulties": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    }
   },
   "notFound": {
     "title": "Not in the library",
