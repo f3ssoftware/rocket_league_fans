@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { CatalogItem, Category, Locale, Rarity } from "@/data/types";
+import { hrefWithLang } from "@/lib/locales";
 import { CategoryIcon } from "@/components/category-icon";
 
 export function ItemCard({
@@ -19,7 +20,7 @@ export function ItemCard({
 }) {
   return (
     <Link
-      href={`/${lang}/items/${item.category}/${item.slug}`}
+      href={hrefWithLang(`/items/${item.category}/${item.slug}`, lang)}
       className="group relative flex min-h-36 flex-col justify-between overflow-hidden rounded-xl border border-border bg-card p-4 pl-5 transition-colors hover:border-white/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
     >
       <span

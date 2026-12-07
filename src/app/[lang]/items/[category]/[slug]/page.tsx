@@ -4,7 +4,7 @@ import { items, getItem } from "@/data/items";
 import { PAINTS } from "@/data/paints";
 import { hitboxDimensions } from "@/data/hitboxes";
 import { isCategory } from "@/data/types";
-import { isLocale } from "@/lib/locales";
+import { hrefWithLang, isLocale } from "@/lib/locales";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { relatedItems } from "@/lib/filter-items";
 import { formatMessage } from "@/lib/utils";
@@ -37,7 +37,7 @@ export default async function ItemPage({
   params: Promise<{ lang: string; category: string; slug: string }>;
 }) {
   const { lang, category, slug } = await params;
-  if (!isLocale(lang)) redirect("/en");
+  if (!isLocale(lang)) redirect("/?lang=en");
   if (!isCategory(category)) notFound();
 
   const item = getItem(slug);
@@ -52,7 +52,7 @@ export default async function ItemPage({
     <article className="grid gap-8">
       <p>
         <Link
-          href={`/${lang}/items/${item.category}`}
+          href={hrefWithLang(`/items/${item.category}`, lang)}
           className="text-sm text-primary hover:underline"
         >
           {formatMessage(dict.item.back, {

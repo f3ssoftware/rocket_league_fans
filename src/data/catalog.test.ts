@@ -4,7 +4,7 @@ import { HITBOXES, LOCALES, type Hitbox } from "@/data/types";
 import { isRarity } from "@/data/rarities";
 import { dictionaryKeys, getDictionary } from "@/i18n/get-dictionary";
 import { filterItems, relatedItems } from "@/lib/filter-items";
-import { negotiateLocale, resolveLocalePath } from "@/lib/locales";
+import { decideLocale, negotiateLocale } from "@/lib/locales";
 import { searchLabels } from "@/lib/search-labels";
 
 const labels = searchLabels(getDictionary("en"), getDictionary("en"));
@@ -112,23 +112,42 @@ describe("locales", () => {
     expect(negotiateLocale(null, "nope")).toBe("en");
   });
 
-  it("prefixes a bare path and sends an unknown code to English", () => {
-    expect(resolveLocalePath("/", "fr")).toEqual({
-      action: "redirect",
-      pathname: "/fr",
+  it("reads lang from the query and rewrites to the internal route", () => {
+    expect(decideLocale("/", "", "fr")).toEqual({
+      type: "redirect",
+      pathname: "/",
+      search: "lang=fr",
+      locale: "fr",
     });
-    expect(resolveLocalePath("/items", "pt")).toEqual({
-      action: "redirect",
-      pathname: "/pt/items",
+    expect(decideLocale("/items", "q=heat", "pt")).toEqual({
+      type: "redirect",
+      pathname: "/items",
+      search: "q=heat&lang=pt",
+      locale: "pt",
     });
-    expect(resolveLocalePath("/de/items/octane", "en")).toEqual({
-      action: "redirect",
-      pathname: "/en/items/octane",
+    expect(decideLocale("/items", "lang=es&q=a", "en")).toEqual({
+      type: "rewrite",
+      pathname: "/es/items",
+      search: "q=a",
+      locale: "es",
     });
-    expect(resolveLocalePath("/pt-br/items", "en")).toEqual({
-      action: "redirect",
-      pathname: "/pt/items",
+    expect(decideLocale("/items/bodies/octane", "lang=de", "pt")).toEqual({
+      type: "redirect",
+      pathname: "/items/bodies/octane",
+      search: "lang=en",
+      locale: "en",
     });
-    expect(resolveLocalePath("/es/items", "en")).toEqual({ action: "next" });
+    expect(decideLocale("/pt/items/bodies", "q=1", "en")).toEqual({
+      type: "redirect",
+      pathname: "/items/bodies",
+      search: "q=1&lang=pt",
+      locale: "pt",
+    });
+    expect(decideLocale("/pt-BR/items", "", "en")).toEqual({
+      type: "redirect",
+      pathname: "/items",
+      search: "lang=pt",
+      locale: "pt",
+    });
   });
 });

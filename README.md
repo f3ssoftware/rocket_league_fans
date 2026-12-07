@@ -15,7 +15,7 @@ npm test
 npm run build
 ```
 
-Open `/` and the app sends you to a language path (`/en`, `/pt`, `/es`, or `/fr`) using a saved choice, then the browser language, then English.
+Open `/` and the app adds `?lang=` using a saved choice, then the browser language, then English. The supported values are `en`, `pt`, `es`, and `fr`, for example `/items?lang=pt`.
 
 ## Stack
 

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { lang as rootLang } from "next/root-params";
-import { isLocale } from "@/lib/locales";
+import { hrefWithLang, isLocale } from "@/lib/locales";
 import { getDictionary } from "@/i18n/get-dictionary";
 
 export default async function NotFound() {
@@ -14,7 +14,7 @@ export default async function NotFound() {
         {dict.notFound.title}
       </h1>
       <p className="text-muted-foreground">{dict.notFound.body}</p>
-      <Link href={`/${locale}`} className="text-primary hover:underline">
+      <Link href={hrefWithLang("/", locale)} className="text-primary hover:underline">
         {dict.notFound.home}
       </Link>
     </div>

@@ -2,7 +2,7 @@
 
 import { usePathname, useRouter } from "next/navigation";
 import { LOCALES, type Locale } from "@/data/types";
-import { rememberLocale } from "@/lib/locales";
+import { publicPathname, rememberLocale } from "@/lib/locales";
 import { Menu, MenuItem } from "@/components/ui/dropdown-menu";
 
 export function LanguageSwitcher({
@@ -19,11 +19,9 @@ export function LanguageSwitcher({
 
   function switchTo(next: Locale) {
     rememberLocale(next);
-    const segments = pathname.split("/");
-    if (segments[1]) segments[1] = next;
-    const nextPath = segments.join("/") || `/${next}`;
-    const search = window.location.search;
-    router.push(`${nextPath}${search}`);
+    const params = new URLSearchParams(window.location.search);
+    params.set("lang", next);
+    router.push(`${publicPathname(pathname)}?${params.toString()}`);
   }
 
   return (

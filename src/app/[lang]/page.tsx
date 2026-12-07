@@ -2,7 +2,7 @@ import Form from "next/form";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { CATEGORIES } from "@/data/types";
-import { isLocale } from "@/lib/locales";
+import { hrefWithLang, isLocale } from "@/lib/locales";
 import { countByCategory } from "@/data/items";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { formatMessage } from "@/lib/utils";
@@ -16,7 +16,7 @@ export default async function HomePage({
   params: Promise<{ lang: string }>;
 }) {
   const { lang } = await params;
-  if (!isLocale(lang)) redirect("/en");
+  if (!isLocale(lang)) redirect("/?lang=en");
   const dict = getDictionary(lang);
 
   return (
@@ -29,7 +29,8 @@ export default async function HomePage({
           {dict.home.title}
         </h1>
         <p className="max-w-2xl text-lg text-muted-foreground">{dict.home.lede}</p>
-        <Form action={`/${lang}/items`} className="mt-2 grid max-w-xl gap-2">
+        <Form action="/items" className="mt-2 grid max-w-xl gap-2">
+          <input type="hidden" name="lang" value={lang} />
           <label htmlFor="home-search" className="text-sm">
             {dict.home.searchLabel}
           </label>
@@ -52,7 +53,7 @@ export default async function HomePage({
           {CATEGORIES.map((category) => (
             <li key={category}>
               <Link
-                href={`/${lang}/items/${category}`}
+                href={hrefWithLang(`/items/${category}`, lang)}
                 className="flex h-full flex-col gap-3 rounded-xl border border-border bg-card p-4 transition-colors hover:border-white/25 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
               >
                 <span className="text-foreground">

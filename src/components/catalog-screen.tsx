@@ -14,7 +14,7 @@ export function CatalogScreen({
   lang: string;
   category?: string;
 }) {
-  if (!isLocale(lang)) redirect("/en/items");
+  if (!isLocale(lang)) redirect("/items?lang=en");
   if (category && !isCategory(category)) notFound();
 
   const dict = getDictionary(lang);

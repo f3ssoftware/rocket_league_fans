@@ -18,6 +18,7 @@ import {
   type SearchLabels,
 } from "@/lib/filter-items";
 import type { Dictionary } from "@/i18n/get-dictionary";
+import { hrefWithLang } from "@/lib/locales";
 import { formatMessage } from "@/lib/utils";
 import { ItemCard } from "@/components/item-card";
 import { FilterSelect, type SelectOption } from "@/components/ui/select";
@@ -66,9 +67,8 @@ export function CatalogBrowser({
       clearTimeout(searchTimer.current);
       searchTimer.current = null;
     }
-    const path = nextCategory ? `/${lang}/items/${nextCategory}` : `/${lang}/items`;
-    const qs = toQueryString(next);
-    const href = qs ? `${path}?${qs}` : path;
+    const path = nextCategory ? `/items/${nextCategory}` : `/items`;
+    const href = hrefWithLang(path, lang, toQueryString(next));
     const navigate = history === "push" ? router.push : router.replace;
     navigate(href, { scroll: false });
   }

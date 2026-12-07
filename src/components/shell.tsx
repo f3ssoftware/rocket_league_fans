@@ -2,6 +2,7 @@ import { Suspense } from "react";
 import Link from "next/link";
 import type { Locale } from "@/data/types";
 import type { Dictionary } from "@/i18n/get-dictionary";
+import { hrefWithLang } from "@/lib/locales";
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { Separator } from "@/components/ui/separator";
 
@@ -25,7 +26,7 @@ export function Shell({
       <header className="border-b border-border bg-black/40">
         <div className="h-1 bg-linear-to-r from-primary via-white/70 to-accent" />
         <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-x-4 gap-y-3 px-4 py-4">
-          <Link href={`/${lang}`} className="grid leading-none">
+          <Link href={hrefWithLang("/", lang)} className="grid leading-none">
             <span className="font-display text-3xl tracking-[0.08em] uppercase">
               {dict.meta.siteName}
             </span>
@@ -35,13 +36,13 @@ export function Shell({
           </Link>
           <nav aria-label={dict.nav.main} className="flex items-center gap-2">
             <Link
-              href={`/${lang}`}
+              href={hrefWithLang("/", lang)}
               className="rounded-md px-3 py-2 text-sm hover:bg-white/5"
             >
               {dict.nav.home}
             </Link>
             <Link
-              href={`/${lang}/items`}
+              href={hrefWithLang("/items", lang)}
               className="rounded-md px-3 py-2 text-sm hover:bg-white/5"
             >
               {dict.nav.items}

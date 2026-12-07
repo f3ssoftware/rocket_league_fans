@@ -30,7 +30,7 @@ export default async function RootLayout({
   children: React.ReactNode;
 }) {
   const value = await rootLang();
-  if (!isLocale(value)) redirect("/en");
+  if (!isLocale(value)) redirect("/?lang=en");
   const dict = getDictionary(value);
 
   return (
